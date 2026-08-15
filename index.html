@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Student Management Dashboard</h1>
+    <p> Here you can Manage all students</p>
+    <input id="name" placeholder="Enter Student Name" type="text">
+    <input id="age" placeholder="Enter Student age" type="number">
+    <label>Select Gender</label>
+    <select id="gender">
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+    <label>Select Class</label>
+    <select id="klass">
+        <option value="jss1">JSS1</option>
+        <option value="jss2">JSS2</option>
+        <option value="jss3">JSS3</option>
+        <option value="sss1">SSS1</option>
+        <option value="sss2">SSS2</option>
+        <option value="sss3">SSS3</option>
+    </select>
+    <input id="score" placeholder="Enter student score" type="number">
+    <button id="addBtn">Add Student</button>
+    <hr>
+    <h2>Sort through Student lists quickly</h2>
+    <hr>
+<h2>Dashboard Statistics</h2>
+<div id="stats">
+    <div class="stat-card">
+        <h3>Total Students</h3>
+        <p id="totalStudents">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Active</h3>
+        <p id="activeStudents">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Average Score</h3>
+        <p id="avgScore">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Highest Score</h3>
+        <p id="highestScore">0</p>
+    </div>
+    <div class="stat-card">
+        <h3>Lowest Score</h3>
+        <p id="lowestScore">0</p>
+    </div>
+</div>
+<hr>
+    <label>Sort by name</label>
+    <input type="text" id="nameFilter">
+    <label>Sort by Class</label>
+    <select id="klassFilter">
+        <option value="ALL">All</option>
+        <option value="jss1">JSS1</option>
+        <option value="jss2">JSS2</option>
+        <option value="jss3">JSS3</option>
+        <option value="sss1">SSS1</option>
+        <option value="sss2">SSS2</option>
+        <option value="sss3">SSS3</option>
+    </select>
+    <label>Sort by Gender</label>
+    <select id="genderFilter">
+        <option value="ALL">ALL</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+    <label>Sort by Status</label>
+    <select id="statusFilter">    
+        <option value="ALL">ALL</option>
+        <option value="active">Active</option>
+        <option value="inactive">Inactive</option>
+    </select>
+    <label>Sort Alphabetically</label>
+    <select id="alphaFilter">
+        <option value="----">----</option>
+        <option value="A-Z">Ascending Order</option>
+        <option value="Z-A">Descending Order</option>
+    </select>
+
+    <hr>
+    <div>
+        <input type="checkbox" id="selectAllCheckbox">Select All
+        <button id="bulkDeleteBtn">Delete Selected(<span id="selectedCount">0</span>)</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Class</th>
+                <th>Gender</th>
+                <th>Score</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="display">
+
+        </tbody>
+    </table>
+    <div id="studentModal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>Student Details</h2>
+            <div id="modalBody">
+
+            </div>
+        </div>
+    </div>
+    <button id="prev">Prev</button>
+    <button id="next">Next</button>
+   <script type="module" src="js/app.js"></script>
+</body>
+</html>
