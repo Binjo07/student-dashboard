@@ -92,6 +92,6 @@ export function updateDashboardStats(){
     },0)
     avgScore.textContent = totalScore > 0 ? (totalScore/getStudents().length).toFixed(2) : 0
     const score = getStudents().map(s=>s.score)
-    highestScore.textContent = score  > 0 ? Math.max(...score) : 0
-    lowestScore.textContent = score > 0 ? Math.min(...score) : 0
+    highestScore.textContent = score.length  > 0 ? Math.max(...score) : 0
+    lowestScore.textContent = score.length > 0 ? Math.min(...score) : 0
 }
